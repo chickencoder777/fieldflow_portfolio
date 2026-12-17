@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>FieldFlow Operations</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div id="login-screen" class="login-wrap">
+      <section class="login-card">
+        <div class="brand-mark">F</div>
+        <p class="eyebrow">FIELD OPERATIONS PLATFORM</p>
+        <h1>Welcome back</h1>
+        <p class="muted">Sign in to manage your operations.</p>
+        <form id="login-form">
+          <label
+            >Username<input name="username" value="manager" required /></label
+          ><label
+            >Password<input
+              name="password"
+              type="password"
+              value="FieldFlow123!"
+              required /></label
+          ><button class="primary full">Sign in</button>
+          <p id="login-error" class="error"></p>
+        </form>
+        <p class="hint">
+          Demo users: admin · manager · tech · inspector<br />Password:
+          FieldFlow123!
+        </p>
+      </section>
+    </div>
+    <div id="app" class="app hidden">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark small">F</span><span>FieldFlow</span>
+        </div>
+        <div class="nav-label">WORKSPACE</div>
+        <nav id="nav">
+          <button data-page="dashboard" class="nav-item active">
+            ▦ <span>Dashboard</span></button
+          ><button data-page="work-orders" class="nav-item">
+            ▤ <span>Work orders</span></button
+          ><button data-page="inspections" class="nav-item">
+            ✓ <span>Inspections</span></button
+          ><button data-page="assets" class="nav-item">
+            ◇ <span>Assets</span></button
+          ><button data-page="customers" class="nav-item">
+            ◎ <span>Customers & sites</span></button
+          ><button data-page="reports" class="nav-item manager-only">
+            ▥ <span>Reports</span></button
+          ><button data-page="admin" class="nav-item admin-only">
+            ⚙ <span>Administration</span>
+          </button>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="avatar" id="avatar">ML</div>
+          <div class="user-meta">
+            <b id="user-name"></b><small id="user-role"></small>
+          </div>
+          <button id="logout">↗</button>
+        </div>
+      </aside>
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <span class="eyebrow"
+              >OPERATIONS / <span id="crumb">OVERVIEW</span></span
+            >
+            <h2 id="page-title">Dashboard</h2>
+          </div>
+          <div class="top-actions">
+            <span class="status-dot"></span>System operational
+            <span class="date-pill" id="today"></span>
+          </div>
+        </header>
+        <section id="content" class="content"></section>
+      </main>
+    </div>
+    <div id="modal" class="modal hidden">
+      <div class="modal-card">
+        <button class="modal-close" id="modal-close">×</button>
+        <div id="modal-content"></div>
+      </div>
+    </div>
+    <div id="toast" class="toast"></div>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
