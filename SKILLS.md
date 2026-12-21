@@ -1,4 +1,4 @@
-# FieldFlow AI Engineering Playbook
+# FieldFlow LLM Integration
 
 > A project-specific operating guide for AI coding assistants, QA partners, and
 > developers. Use it to understand the system, make a small safe change, and
