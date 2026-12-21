@@ -1,4 +1,3 @@
-# FieldFlow
 
 ## Quality Assurance Automation & Business Improvement Proposal
 
