@@ -10,7 +10,7 @@
 | **Browser**          | Chromium (Playwright)                                     |
 | **Operating System** | macOS                                                     |
 | **Reported By**      | QA - Jessie Ritter                                        |
-| **Reproducibility**  | 5/4 |
+| **Reproducibility**  | 5/5 |
 
 ## 1. Summary
 

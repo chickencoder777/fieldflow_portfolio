@@ -59,7 +59,7 @@ The browser suite currently has 11 implemented journeys and a reserved test slot
 
 ## Structure
 
-`fieldflow/app.py` contains API routes and business rules; `database.py` contains SQLite schema/seed data; `static/` contains the multi-page UI; `tests/api/` and `tests/e2e/` contain automation; `docs/` contains BRD, QA strategy, test plan and traceability.
+`fieldflow/app.py` contains API routes and business rules; `database.py` contains SQLite schema/seed data; `static/` contains the multi-page UI; `tests/api/` and `tests/e2e/` contain automation; `docs/` contains the [business improvement proposal](./docs/business-case.md), BRD, QA strategy, test plan and traceability.
 
 ## Limitations
 

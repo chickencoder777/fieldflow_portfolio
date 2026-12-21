@@ -364,5 +364,3 @@ def test_inspector_can_record_follow_up_but_cannot_create_work_orders(page):
     expect(inspection_row).to_contain_text("Needs Follow-up")
     expect(inspection_row).not_to_contain_text("WO #")
 
-
-# YOUR TEST: add your own end-to-end user journey here to complete the 12-test suite.

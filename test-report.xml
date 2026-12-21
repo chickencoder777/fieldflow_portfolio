@@ -1,1 +1,120 @@
-<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="24" time="74.955" timestamp="2026-12-17T15:17:42.868437-06:00" hostname="TBD-CAN-MAC.local"><testcase classname="tests.api.test_inspection_workflow" name="test_failed_inspection_creates_high_priority_corrective_order" time="0.306" /><testcase classname="tests.api.test_inspection_workflow" name="test_passed_inspection_does_not_create_order" time="0.295" /><testcase classname="tests.api.test_inspection_workflow" name="test_failed_inspection_marks_asset_needs_service" time="0.293" /><testcase classname="tests.api.test_permissions_and_orders" name="test_bad_password_rejected" time="0.286" /><testcase classname="tests.api.test_permissions_and_orders" name="test_private_api_requires_login" time="0.233" /><testcase classname="tests.api.test_permissions_and_orders" name="test_technician_cannot_view_reports" time="0.309" /><testcase classname="tests.api.test_permissions_and_orders" name="test_only_admin_can_view_users" time="0.348" /><testcase classname="tests.api.test_permissions_and_orders" name="test_manager_can_list_only_active_technicians_for_assignment" time="0.347" /><testcase classname="tests.api.test_permissions_and_orders" name="test_manager_can_create_work_order" time="0.291" /><testcase classname="tests.api.test_permissions_and_orders" name="test_technician_cannot_create_work_order" time="0.287" /><testcase classname="tests.api.test_permissions_and_orders" name="test_asset_must_belong_to_selected_site" time="0.287" /><testcase classname="tests.api.test_permissions_and_orders" name="test_invalid_status_rejected" time="0.288" /><testcase classname="tests.api.test_permissions_and_orders" name="test_technician_sees_assigned_work_only" time="0.287" /><testcase classname="tests.e2e.test_browser_journeys" name="test_manager_navigation_to_main_modules" time="5.836" /><testcase classname="tests.e2e.test_browser_journeys" name="test_failed_inspection_creates_corrective_order_and_updates_asset" time="7.817" /><testcase classname="tests.e2e.test_browser_journeys" name="test_manager_assigns_work_that_technician_completes" time="14.011" /><testcase classname="tests.e2e.test_browser_journeys" name="test_invalid_login_shows_error_then_allows_retry" time="3.574" /><testcase classname="tests.e2e.test_browser_journeys" name="test_user_can_sign_out_and_sign_in_as_another_role" time="5.107" /><testcase classname="tests.e2e.test_browser_journeys" name="test_manager_creates_searches_filters_and_updates_work_order" time="11.896" /><testcase classname="tests.e2e.test_browser_journeys" name="test_passed_inspection_is_saved_without_corrective_order" time="5.823" /><testcase classname="tests.e2e.test_browser_journeys" name="test_asset_search_filters_results_and_handles_no_matches" time="4.594" /><testcase classname="tests.e2e.test_browser_journeys" name="test_customer_directory_shows_accounts_and_their_sites" time="3.095" /><testcase classname="tests.e2e.test_browser_journeys" name="test_administrator_can_review_user_directory" time="3.084" /><testcase classname="tests.e2e.test_browser_journeys" name="test_inspector_can_record_follow_up_but_cannot_create_work_orders" time="6.195" /></testsuite></testsuites>
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="24" time="82.030" timestamp="2026-12-18T09:24:14.679482-06:00" hostname="TBD-CAN-MAC.local"><testcase classname="tests.api.test_inspection_workflow" name="test_failed_inspection_creates_high_priority_corrective_order" time="0.302" /><testcase classname="tests.api.test_inspection_workflow" name="test_passed_inspection_does_not_create_order" time="0.293" /><testcase classname="tests.api.test_inspection_workflow" name="test_failed_inspection_marks_asset_needs_service" time="0.292" /><testcase classname="tests.api.test_permissions_and_orders" name="test_bad_password_rejected" time="0.289" /><testcase classname="tests.api.test_permissions_and_orders" name="test_private_api_requires_login" time="0.235" /><testcase classname="tests.api.test_permissions_and_orders" name="test_technician_cannot_view_reports" time="0.292" /><testcase classname="tests.api.test_permissions_and_orders" name="test_only_admin_can_view_users" time="0.350" /><testcase classname="tests.api.test_permissions_and_orders" name="test_manager_can_list_only_active_technicians_for_assignment" time="0.353" /><testcase classname="tests.api.test_permissions_and_orders" name="test_manager_can_create_work_order" time="0.292" /><testcase classname="tests.api.test_permissions_and_orders" name="test_technician_cannot_create_work_order" time="0.290" /><testcase classname="tests.api.test_permissions_and_orders" name="test_asset_must_belong_to_selected_site" time="0.289" /><testcase classname="tests.api.test_permissions_and_orders" name="test_invalid_status_rejected" time="0.290" /><testcase classname="tests.api.test_permissions_and_orders" name="test_technician_sees_assigned_work_only" time="0.295" /><testcase classname="tests.e2e.test_browser_journeys" name="test_manager_navigation_to_main_modules" time="5.786" /><testcase classname="tests.e2e.test_browser_journeys" name="test_failed_inspection_creates_corrective_order_and_updates_asset" time="7.740" /><testcase classname="tests.e2e.test_browser_journeys" name="test_manager_assigns_work_that_technician_completes" time="17.481"><failure message="AssertionError: Locator expected to contain text 'In Progress'&#10;Actual value: #60 · E2E assigned repair 0df5957fManualNorthstar - Plant 1NS-PMP-014Taylor ChenHighOpen—Update &#10;Call log:&#10;  - Expect &quot;to_contain_text&quot; with timeout 5000ms&#10;  - waiting for locator(&quot;#order-body tr&quot;).filter(has_text=&quot;E2E assigned repair 0df5957f&quot;)&#10;    14 × locator resolved to &lt;tr&gt;…&lt;/tr&gt;&#10;       - unexpected value &quot;#60 · E2E assigned repair 0df5957fManualNorthstar - Plant 1NS-PMP-014Taylor ChenHighOpen—Update&quot;">page = &lt;Page url='http://127.0.0.1:8000/'&gt;
+
+    def test_manager_assigns_work_that_technician_completes(page):
+        order_title = f"E2E assigned repair {uuid4().hex[:8]}"
+        sign_in(page, "manager")
+        open_page(page, "Work orders")
+        page.get_by_role("button", name="New work order").click()
+    
+        enter_text(page.locator("#order-form input[name='title']"), order_title)
+        enter_text(
+            page.locator("#order-form textarea[name='description']"),
+            "Repair the test asset and confirm it is safe to return to service.",
+        )
+        page.locator("#order-form select[name='site_id']").select_option(
+            label="Northstar - Plant 1"
+        )
+        page.locator("#order-form select[name='asset_id']").select_option(
+            label="NS-PMP-014 · Transfer Pump 14"
+        )
+        page.locator("#order-form select[name='priority']").select_option("High")
+        technician_options = page.locator("#order-form select[name='assigned_to'] option")
+        expect(technician_options).to_have_count(2)
+        expect(technician_options.nth(1)).to_have_text("Taylor Chen")
+        page.locator("#order-form select[name='assigned_to']").select_option(
+            label="Taylor Chen"
+        )
+        page.get_by_role("button", name="Create work order").click()
+        expect_toast(page, "Work order created")
+    
+        page.locator("#logout").click()
+        expect(page.locator("#login-screen")).to_be_visible()
+        sign_in(page, "tech")
+        open_page(page, "Work orders")
+    
+        expect(page.get_by_role("heading", name="My assigned work")).to_be_visible()
+        expect(page.locator("#new-order")).to_have_count(0)
+        page.locator("#search-order").fill(order_title)
+        work_order = page.locator("#order-body tr").filter(has_text=order_title)
+        expect(work_order).to_have_count(1)
+        expect(work_order).to_contain_text("Taylor Chen")
+        expect(work_order).to_contain_text("High")
+        expect(work_order).to_contain_text("Open")
+    
+        work_order.get_by_role("button", name="Update").click()
+        page.locator("#new-status").select_option("In Progress")
+        page.get_by_role("button", name="Save status").click()
+    
+        work_order = page.locator("#order-body tr").filter(has_text=order_title)
+&gt;       expect(work_order).to_contain_text("In Progress")
+E       AssertionError: Locator expected to contain text 'In Progress'
+E       Actual value: #60 · E2E assigned repair 0df5957fManualNorthstar - Plant 1NS-PMP-014Taylor ChenHighOpen—Update 
+E       Call log:
+E         - Expect "to_contain_text" with timeout 5000ms
+E         - waiting for locator("#order-body tr").filter(has_text="E2E assigned repair 0df5957f")
+E           14 × locator resolved to &lt;tr&gt;…&lt;/tr&gt;
+E              - unexpected value "#60 · E2E assigned repair 0df5957fManualNorthstar - Plant 1NS-PMP-014Taylor ChenHighOpen—Update"
+
+tests/e2e/test_browser_journeys.py:163: AssertionError</failure></testcase><testcase classname="tests.e2e.test_browser_journeys" name="test_invalid_login_shows_error_then_allows_retry" time="3.527" /><testcase classname="tests.e2e.test_browser_journeys" name="test_user_can_sign_out_and_sign_in_as_another_role" time="5.122" /><testcase classname="tests.e2e.test_browser_journeys" name="test_manager_creates_searches_filters_and_updates_work_order" time="15.803"><failure message="AssertionError: Locator expected to contain text 'Status updated'&#10;Actual value: Request failed &#10;Call log:&#10;  - Expect &quot;to_contain_text&quot; with timeout 5000ms&#10;  - waiting for locator(&quot;#toast&quot;)&#10;    8 × locator resolved to &lt;div id=&quot;toast&quot; class=&quot;toast show&quot;&gt;Request failed&lt;/div&gt;&#10;      - unexpected value &quot;Request failed&quot;&#10;    6 × locator resolved to &lt;div id=&quot;toast&quot; class=&quot;toast&quot;&gt;Request failed&lt;/div&gt;&#10;      - unexpected value &quot;Request failed&quot;">page = &lt;Page url='http://127.0.0.1:8000/'&gt;
+
+    def test_manager_creates_searches_filters_and_updates_work_order(page):
+        order_title = f"E2E filterable repair {uuid4().hex[:8]}"
+        sign_in(page, "manager")
+        open_page(page, "Work orders")
+        page.get_by_role("button", name="New work order").click()
+    
+        page.locator("#order-form input[name='title']").fill(order_title)
+        page.locator("#order-form textarea[name='description']").fill(
+            "Inspect the lift and replace the worn component if required."
+        )
+        page.locator("#order-form select[name='site_id']").select_option(
+            label="Cedar Ridge - Tower A"
+        )
+        page.locator("#order-form select[name='asset_id']").select_option(
+            label="CR-LFT-002 · Passenger Lift 2"
+        )
+        page.locator("#order-form select[name='priority']").select_option("Critical")
+        page.locator("#order-form select[name='assigned_to']").select_option("")
+        page.locator("#order-form input[name='due_date']").fill("2027-01-15")
+        page.get_by_role("button", name="Create work order").click()
+        expect_toast(page, "Work order created")
+    
+        page.locator("#search-order").fill(order_title)
+        order_row = page.locator("#order-body tr").filter(has_text=order_title)
+        expect(order_row).to_have_count(1)
+        expect(order_row).to_contain_text("Cedar Ridge - Tower A")
+        expect(order_row).to_contain_text("CR-LFT-002")
+        expect(order_row).to_contain_text("Unassigned")
+        expect(order_row).to_contain_text("Critical")
+        expect(order_row).to_contain_text("Open")
+        expect(order_row).to_contain_text("2027-01-15")
+    
+        page.locator("#filter-status").select_option("Completed")
+        expect(page.locator("#order-body tr")).to_have_text("No matching work orders.")
+        page.locator("#filter-status").select_option("Open")
+        order_row = page.locator("#order-body tr").filter(has_text=order_title)
+        expect(order_row).to_be_visible()
+    
+        order_row.get_by_role("button", name="Update").click()
+        page.locator("#new-status").select_option("On Hold")
+        page.get_by_role("button", name="Save status").click()
+&gt;       expect_toast(page, "Status updated")
+
+tests/e2e/test_browser_journeys.py:245: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+page = &lt;Page url='http://127.0.0.1:8000/'&gt;, message = 'Status updated'
+
+    def expect_toast(page, message):
+&gt;       expect(page.locator("#toast")).to_contain_text(message)
+E       AssertionError: Locator expected to contain text 'Status updated'
+E       Actual value: Request failed 
+E       Call log:
+E         - Expect "to_contain_text" with timeout 5000ms
+E         - waiting for locator("#toast")
+E           8 × locator resolved to &lt;div id="toast" class="toast show"&gt;Request failed&lt;/div&gt;
+E             - unexpected value "Request failed"
+E           6 × locator resolved to &lt;div id="toast" class="toast"&gt;Request failed&lt;/div&gt;
+E             - unexpected value "Request failed"
+
+tests/e2e/test_browser_journeys.py:51: AssertionError</failure></testcase><testcase classname="tests.e2e.test_browser_journeys" name="test_passed_inspection_is_saved_without_corrective_order" time="5.669" /><testcase classname="tests.e2e.test_browser_journeys" name="test_asset_search_filters_results_and_handles_no_matches" time="4.639" /><testcase classname="tests.e2e.test_browser_journeys" name="test_customer_directory_shows_accounts_and_their_sites" time="3.060" /><testcase classname="tests.e2e.test_browser_journeys" name="test_administrator_can_review_user_directory" time="3.061" /><testcase classname="tests.e2e.test_browser_journeys" name="test_inspector_can_record_follow_up_but_cannot_create_work_orders" time="6.158" /></testsuite></testsuites>
