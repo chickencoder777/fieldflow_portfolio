@@ -91,31 +91,34 @@ product defects should be counted separately.
 ## 04 · What could the time be worth?
 
 Here is an example of how to estimate the value of time freed up by automation.
-It is for illustration only, not a GroveWare estimate.
+It is for illustration only, not a GroveWare estimate. In this example, the
+**40 hours** are spent on repeatable QA checks that could be automated, not all
+QA work. Manual, exploratory, and other testing would still be needed.
 
-Suppose the selected checks take **20 hours each week** today, and the pilot
-brings that down to **5 hours**. That would free up **15 hours a week**. Using
-**48 working weeks a year** and an estimated staff cost of **$50 an hour**:
+Suppose those checks currently take **40 hours each week**, and running and
+maintaining the automated tests takes **5 hours a week**. That would free up
+**35 hours a week**. Using **48 working weeks a year** and an estimated staff
+cost of **$40 an hour**:
 
 | Calculation | Example |
 | --- | ---: |
-| Current testing time | 20 hours / week |
-| Testing time with automation | 5 hours / week |
-| Time freed up | **15 hours / week** |
-| Time freed up in a year (15 × 48) | **720 hours / year** |
-| Estimated value of that time (720 × $50) | **$36,000 / year** |
+| Current repeatable QA checks | 40 hours / week |
+| Running and maintaining automated tests | 5 hours / week |
+| Time freed up | **35 hours / week** |
+| Time freed up in a year (35 × 48) | **1,680 hours / year** |
+| Estimated value of that time (1,680 × $40) | **$67,200 / year** |
 
-The $36,000 is the estimated value of time that could be spent on other work. It
+The $67,200 is the estimated value of time that could be spent on other work. It
 is **not automatically money saved**. It counts as a cash saving only if it
 reduces actual spending, such as overtime or outside testing. The estimate also
-needs to account for the time and cost of building, running, and maintaining the
-tests.
+needs to account for the cost of building the tests and any extra licensing or
+infrastructure.
 
 ### Fill in the actual figures
 
 ```text
 Hours freed up each year =
-  (current testing hours per week - testing hours during the pilot)
+  (current repeatable QA hours per week - automated test work per week)
   × working weeks per year
 
 Estimated value of time freed up =
@@ -123,7 +126,7 @@ Estimated value of time freed up =
 
 Yearly automation cost =
   (initial setup cost ÷ years used to spread that cost)
-  + yearly maintenance and infrastructure costs
+  + yearly licensing and infrastructure costs
 
 Net yearly value =
   estimated value of time freed up - yearly automation cost
@@ -134,13 +137,13 @@ Illustrative ROI =
 
 | Figure to confirm | GroveWare value |
 | --- | --- |
-| Current time spent testing | `[___ hours / week]` |
-| Time spent testing during the pilot | `[___ hours / week]` |
+| Current time spent on repeatable QA checks | `[___ hours / week]` |
+| Time spent running and maintaining automated tests | `[___ hours / week]` |
 | Working weeks used for the calculation | `[___ weeks / year]` |
 | Estimated staff cost | `[$___ / hour]` |
 | Initial setup and implementation | `[$___ or ___ staff hours]` |
 | Years used to spread the initial cost | `[___ years]` |
-| Yearly maintenance and infrastructure | `[$___ / year or ___ staff hours / year]` |
+| Yearly licensing and infrastructure | `[$___ / year]` |
 
 This ROI is based on the value of staff time, not necessarily cash savings. For
 a cash ROI, use confirmed cost reductions instead. If the costs are not known,
@@ -151,14 +154,17 @@ information.
 
 ### How different results change the estimate
 
-The table below keeps the same example assumptions: 20 hours of testing a week,
-48 working weeks a year, and $50 per hour. Actual results may be different.
+The table below keeps the same example assumptions: 40 hours of repeatable QA
+checks a week, 48 working weeks a year, and $40 per hour. The final row matches
+the example above, with 5 hours a week spent running and maintaining the tests.
+Actual results may be different.
 
-| Time saved | Hours freed up / week | Hours freed up / year | Estimated value / year |
+| Reduction in selected QA effort | Hours freed up / week | Hours freed up / year | Estimated value / year |
 | ---: | ---: | ---: | ---: |
-| 25% | 5 | 240 | $12,000 |
-| 50% | 10 | 480 | $24,000 |
-| 75% | 15 | 720 | $36,000 |
+| 25% | 10 | 480 | $19,200 |
+| 50% | 20 | 960 | $38,400 |
+| 75% | 30 | 1,440 | $57,600 |
+| 87.5% (5 hours remain) | 35 | 1,680 | $67,200 |
 
 ## 05 · Things to watch
 
